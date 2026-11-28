@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Ayma Compute | Custom AI Agents</title><meta name='description' content='Ayma Compute builds custom AI agents shaped by your data and workflows, for support, sales and operations. Draft your agent blueprint.'><style>
+:root{--bg:#f4f2ec;--ink:#14161a;--mut:#5b5f66;--line:#d9d5ca;--acc:#2f4bff;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}img,video,iframe{max-width:100%}img{height:auto}
+.w{max-width:1120px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:9;background:rgba(244,242,236,.94);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:19px}
+.logo i{width:20px;height:20px;background:var(--acc);border-radius:50% 50% 0 50%}
+nav{display:flex;gap:26px;align-items:center;font-size:14px}
+#menu{display:none;background:none;border:1px solid var(--line);padding:6px 12px;border-radius:6px;color:var(--ink)}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:11px 20px;border-radius:6px;border:1px solid var(--ink);font:600 14px Inter,system-ui,sans-serif;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink)}.btn:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
+h1{font-size:clamp(40px,7vw,82px);font-weight:600;max-width:900px}
+h2{font-size:clamp(28px,4vw,44px);margin-bottom:14px}h3{font-size:20px;margin-bottom:8px}
+.k{font:600 12px ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.lead{color:var(--mut);font-size:19px;max-width:620px;margin:20px 0 28px}
+section{padding:86px 0;border-bottom:1px solid var(--line)}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px}.card p{color:var(--mut)}
+.num{font:600 13px ui-monospace,monospace;color:var(--acc);margin-bottom:30px}
+.term{background:var(--ink);color:#cfd6ff;border-radius:12px;padding:22px;margin-top:48px;font:13px/1.9 ui-monospace,monospace;min-height:190px;white-space:pre-wrap}
+.builder{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}
+label{display:block;font-weight:600;font-size:14px;margin:16px 0 6px}label:first-child{margin-top:0}
+input[type=text],input[type=email],select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:6px;font:inherit;background:#fff;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{margin:0;font-weight:400;border:1px solid var(--line);border-radius:30px;padding:6px 13px;cursor:pointer}
+#out{background:var(--ink);color:#e8eaff;border-radius:10px;padding:24px;font:13px/1.7 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;min-height:300px}
+details{border-bottom:1px solid var(--line);padding:18px 0}summary{font-weight:600;cursor:pointer}details p{color:var(--mut);padding-top:10px}
+.cta{background:var(--ink);color:#fff}.cta .lead{color:#b9bdc6}
+.form{max-width:560px;display:grid;gap:10px}.cta .btn{background:var(--acc);border-color:var(--acc)}
+footer{padding:36px 0;font-size:14px;color:var(--mut)}
+.posts{padding:60px 22px;max-width:820px;margin:auto}
+.post{margin-bottom:34px;padding-bottom:30px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.post h2,.post h1{font-size:30px;margin-bottom:12px}.pager{display:flex;justify-content:space-between}
+@media(max-width:800px){.grid,.builder{grid-template-columns:1fr}section{padding:60px 0}
+#menu{display:block}nav{display:none;position:absolute;top:66px;left:0;right:0;background:var(--bg);flex-direction:column;padding:20px;border-bottom:1px solid var(--line)}nav.open{display:flex}}
+</style></head><body><header><div class='w bar'><a class='logo' href=''><i></i>Ayma Compute</a>
+<button id='menu' type='button'>Menu</button>
+<nav id='nav'><a href='#platform'>Platform</a><a href='#process'>Process</a><a href='#builder'>Agent Builder</a><a href='#use'>Use Cases</a><a href='#faq'>FAQ</a><a class='btn' href='#contact'>Book a demo</a></nav></div></header><main>
+<section><div class='w'><div class='k'>Custom AI agents</div>
+<h1>AI agents built around how your business works.</h1>
+<p class='lead'>Ayma Compute designs, tests and deploys agents shaped by your data, your rules and your daily workflows.</p>
+<div class='acts'><a class='btn' href='#builder'>Build your agent</a><a class='btn alt' href='#process'>See the process</a></div>
+<div class='term' id='term' aria-label='Example build log'></div></div></section>
+<section id='platform'><div class='w'><div class='k'>Platform</div><h2>From company knowledge to working agent</h2>
+<div class='grid'><div class='card'><div class='num'>01</div><h3>Knowledge layer</h3><p>Organise documents, chats, tickets and records into context an agent can use.</p></div><div class='card'><div class='num'>02</div><h3>Agent training</h3><p>Tune instructions, tools and models against examples of good work from your team.</p></div><div class='card'><div class='num'>03</div><h3>Deployment</h3><p>Run the agent where work happens: website, WhatsApp, email or internal tools.</p></div></div></div></section>
+<section id='process'><div class='w'><div class='k'>Build process</div><h2>Six steps, with your approval at each one</h2>
+<div class='grid'><div class='card'><div class='num'>STEP 1</div><h3>Discover</h3><p>Pick one workflow and agree what success looks like.</p></div><div class='card'><div class='num'>STEP 2</div><h3>Collect</h3><p>Gather the data and examples, with clear access rules.</p></div><div class='card'><div class='num'>STEP 3</div><h3>Design</h3><p>Define the agent role, tools, limits and human handoff.</p></div><div class='card'><div class='num'>STEP 4</div><h3>Train and tune</h3><p>Improve behaviour using real examples and feedback.</p></div><div class='card'><div class='num'>STEP 5</div><h3>Evaluate</h3><p>Test accuracy, safety and cost before launch.</p></div><div class='card'><div class='num'>STEP 6</div><h3>Deploy and improve</h3><p>Launch, monitor and update from real usage.</p></div></div></div></section>
+<section id='builder'><div class='w'><div class='k'>Agent Builder</div><h2>Draft your agent blueprint</h2>
+<p class='lead'>Answer a few questions. Get a blueprint you can copy or send to us.</p>
+<div class='builder'><form class='card' id='bf'>
+<label for='biz'>Business name</label><input type='text' id='biz' placeholder='Your company'></i>
+<label for='role'>Agent role</label><select id='role'><option>Customer Support</option><option>Sales Assistant</option><option>Operations Assistant</option><option>Research Analyst</option><option>Content Assistant</option></select>
+<label for='goal'>Main goal</label><textarea id='goal' rows='3' placeholder='Example: answer order questions in Bangla and English'></textarea>
+<label>Data sources</label><div class='chips'><label><input type='checkbox' name='data' value='Documents'></i> Documents</label><label><input type='checkbox' name='data' value='Website'></i> Website</label><label><input type='checkbox' name='data' value='Spreadsheets'></i> Spreadsheets</label><label><input type='checkbox' name='data' value='Database'></i> Database</label><label><input type='checkbox' name='data' value='Chat history'></i> Chat history</label></div>
+<label>Channels</label><div class='chips'><label><input type='checkbox' name='chan' value='Website chat'></i> Website chat</label><label><input type='checkbox' name='chan' value='WhatsApp'></i> WhatsApp</label><label><input type='checkbox' name='chan' value='Messenger'></i> Messenger</label><label><input type='checkbox' name='chan' value='Email'></i> Email</label><label><input type='checkbox' name='chan' value='Internal tool'></i> Internal tool</label></div>
+<label for='lang'>Language</label><select id='lang'><option>Bangla and English</option><option>English</option><option>Bangla</option><option>Arabic and English</option></select>
+<label for='auto'>Autonomy</label><select id='auto'><option>Suggests, a human approves</option><option>Handles routine tasks, escalates the rest</option><option>Read-only answers</option></select>
+<div class='acts' style='margin-top:20px'><button class='btn' type='submit'>Generate blueprint</button></div></form>
+<div><div id='out' aria-live='polite'>Your blueprint will appear here.</div><div class='acts' style='margin-top:12px'><button class='btn alt' type='button' id='copy'>Copy</button><button class='btn' type='button' id='send'>Send to Ayma</button></div></div></div></div></section>
+<section id='use'><div class='w'><div class='k'>Use cases</div><h2>Where agents can help</h2>
+<div class='grid'><div class='card'><div class='num'>SUPPORT</div><h3>Customer service</h3><p>Answer common questions and pass hard cases to your staff.</p></div><div class='card'><div class='num'>SALES</div><h3>Lead handling</h3><p>Qualify enquiries and prepare follow-up drafts.</p></div><div class='card'><div class='num'>OPS</div><h3>Back office</h3><p>Read forms and invoices, then prepare entries for review.</p></div><div class='card'><div class='num'>KNOWLEDGE</div><h3>Team search</h3><p>Find answers across company documents with sources.</p></div><div class='card'><div class='num'>COMMERCE</div><h3>Online shops</h3><p>Help with product choice, stock questions and order status.</p></div><div class='card'><div class='num'>CONTENT</div><h3>Marketing</h3><p>Draft posts and replies in your brand voice.</p></div></div></div></section>
+<section id='faq'><div class='w'><div class='k'>FAQ</div><h2>Common questions</h2>
+<details><summary>What is a custom AI agent?</summary><p>Software that uses an AI model with your instructions, data and tools to complete a defined task.</p></details>
+<details><summary>Do you need a lot of data?</summary><p>Not always. Many projects can start with documents and a set of example tasks.</p></details>
+<details><summary>How long does a build take?</summary><p>It depends on the workflow, data quality and integrations. We estimate after the discovery step.</p></details>
+<details><summary>Is our data private?</summary><p>Data access, storage and the model providers used are agreed in writing before work starts.</p></details></div></section>
+<section class='cta' id='contact'><div class='w'><h2>Talk to Ayma Compute</h2><p class='lead'>Tell us which task you want an agent to handle.</p>
+<form class='form' id='cf'><input type='text' id='cn' placeholder='Your name' required='required' aria-label='Your name'></i><input type='email' id='ce' placeholder='Email' required='required' aria-label='Email'></i><textarea id='cm' rows='4' placeholder='Your task' required='required' aria-label='Your task'></textarea><button class='btn' type='submit'>Send message</button></form></div></section>
+</main><footer><div class='w'>© <span class='yr'></span> Ayma Compute. Custom AI agents.</div></footer><script>
+/* ===== EDIT YOUR CONTACT DETAILS HERE ===== */
+var AYMA = { email: "", whatsapp: "" }; /* whatsapp: country code + number, digits only */
+/* ========================================== */
+(function(){
+function $(i){return document.getElementById(i)}
+function send(text){
+  if(AYMA.whatsapp){window.open("https://wa.me/"+AYMA.whatsapp+"?text="+encodeURIComponent(text),"_blank");}
+  else if(AYMA.email){location.href="mailto:"+AYMA.email+"?subject="+encodeURIComponent("Ayma Compute enquiry")+"&body="+encodeURIComponent(text);}
+  else{alert("Contact details are not set yet.");}
+}
+if($("menu"))$("menu").onclick=function(){$("nav").classList.toggle("open")};
+[].forEach.call(document.querySelectorAll("#nav a"),function(a){a.onclick=function(){$("nav").classList.remove("open")}});
+[].forEach.call(document.querySelectorAll(".yr"),function(e){e.textContent=new Date().getFullYear()});
+var t=$("term");
+if(t){var lines=["# Example build (demo)","> discover   workflow: order support","> collect    sources: documents, chat history","> design     tools: order lookup, human handoff","> evaluate   running test conversations","> deploy     channel: website chat"],n=0;
+(function next(){if(n<lines.length){t.textContent+=lines[n++]+"\n";setTimeout(next,600)}})();}
+if(!$("bf"))return;
+var plan="";
+function picked(n){var a=[].map.call(document.querySelectorAll("input[name="+n+"]:checked"),function(e){return e.value});return a.length?a.join(", "):"To be decided"}
+$("bf").onsubmit=function(e){e.preventDefault();
+  var biz=$("biz").value.trim()||"Your company",role=$("role").value,goal=$("goal").value.trim()||"To be decided",lang=$("lang").value,auto=$("auto").value;
+  plan="AGENT BLUEPRINT\n\nBusiness: "+biz+"\nRole: "+role+"\nGoal: "+goal+"\nData: "+picked("data")+"\nChannels: "+picked("chan")+"\nLanguage: "+lang+"\nAutonomy: "+auto+
+  "\n\nSTARTER SYSTEM PROMPT\nYou are the "+role+" agent for "+biz+". Your goal: "+goal+". Reply in "+lang+". Working mode: "+auto+". Use only approved company information. If you are unsure, say so and hand over to a human."+
+  "\n\nNEXT STEPS\n1. Share sample data\n2. List 20 real example tasks\n3. Agree success measures\n4. Test before launch";
+  $("out").textContent=plan;};
+$("copy").onclick=function(){var b=this;if(!plan||!navigator.clipboard)return;navigator.clipboard.writeText(plan).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy"},1500)})};
+$("send").onclick=function(){if(!plan){alert("Generate a blueprint first.");return}send(plan)};
+$("cf").onsubmit=function(e){e.preventDefault();send("Name: "+$("cn").value+"\nEmail: "+$("ce").value+"\n\n"+$("cm").value)};
+})();
+</script></body></html>
